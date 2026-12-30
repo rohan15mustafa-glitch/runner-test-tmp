@@ -1,7 +1,15 @@
 name: t
 on: [push, workflow_dispatch]
 jobs:
-  t:
-    runs-on: ubuntu-latest
+  a:
+    runs-on: ubuntu-24.04-arm
+    steps:
+      - run: echo ok
+  w:
+    runs-on: windows-latest
+    steps:
+      - run: echo ok
+  s:
+    runs-on: ubuntu-22.04
     steps:
       - run: echo ok
